@@ -1,8 +1,8 @@
 import sys
 
-# Fastest run-length encoder: one line of lowercase letters in,
+# Fastest run-length encoder: a line of lowercase letters in,
 # aaabbc -> a3b2c1 out. The inner loop walks bytes and only
-# touches the output list only when a run actually ends.
+# touches the output list only at the moment a run ends.
 data = sys.stdin.buffer.read().strip()
 out = []
 append = out.append
